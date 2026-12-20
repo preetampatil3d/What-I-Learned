@@ -6,5 +6,6 @@
   - docker compose -f full-stack.yml up
   - docker compose -f full-stack.yml down
 - Open Conduktor: http://localhost:8080
+- localhost:8080 - username: preetam1910@gmail.com password:
 
 - Connect to kafka container to use CLI commands.

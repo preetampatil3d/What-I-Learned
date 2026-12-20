@@ -53,14 +53,14 @@ s1.get()
 ```
 
 
-# Maker/tagging Interface : Interface that dont have any methods / Empty
+# Marker/tagging Interface : Interface that dont have any methods / Empty
 - It Provides run time information about object, So compiler and JVM have addtional information about object.
 - Example : Clonable , Serialisable
 - If we try to clone/Serialize Object which has not implemented clonable/serializable. Then JVM will throw and error.
 
 - Custom
 ```
-// create maker ineterface
+// create Marker ineterface
 public interface deletable{} 
 
 // Implement to add this tag/metadata to indicate that this is deletable
